@@ -2,6 +2,11 @@
 
 O arquivo principal e vitrine deste repositório é o **[`prototipo1.py`](./prototipo1.py)**. Ele implementa um modelo de regressão linear do zero em Python para estimar valores de negócio (como faturamento) a partir de quantidades informadas pelo usuário, exibindo o aprendizado em 4 gráficos.
 
+## Download e acesso rápido
+- **[Ver `prototipo1.py` no navegador](https://github.com/Danfcc-THEstar/regressao-linear-modelo-de-avalia-o-de-produtividade-de-neg-cios/blob/main/prototipo1.py)**
+- **[Baixar somente o `prototipo1.py` (direto)](https://raw.githubusercontent.com/Danfcc-THEstar/regressao-linear-modelo-de-avalia-o-de-produtividade-de-neg-cios/main/prototipo1.py)** *(clique direito → "Salvar link como..." se abrir o texto)*
+- **[Baixar projeto completo (`.zip`)](https://github.com/Danfcc-THEstar/regressao-linear-modelo-de-avalia-o-de-produtividade-de-neg-cios/archive/refs/heads/main.zip)**
+
 > **Como este projeto foi feito:** todos os códigos foram **escritos à mão** por mim como parte da minha jornada de aprendizado em Machine Learning, e **revisados com apoio de IA (Claude e Gemini)** para validar matemática, organizar os gráficos e adicionar travas de segurança.
 
 ---
