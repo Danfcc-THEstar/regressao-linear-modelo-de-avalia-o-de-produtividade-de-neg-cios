@@ -13,10 +13,10 @@ def codigo1():
     plt.scatter(x, y, marker='x', c='r')
     #titlulo
     plt.title("Housing Prices")
-    #titlulo eixo X
-    plt.ylabel('X')
+    #titulo eixo x
+    plt.xlabel('x')
     #titulo eixo y
-    plt.xlabel('y')
+    plt.ylabel('y')
     #mostrar grafico
     plt.show()
 
@@ -38,4 +38,5 @@ def codigo2():
     plt.show()
 
 
-codigo2()
+if __name__ == "__main__":
+    codigo2()
