@@ -66,28 +66,6 @@ if True:  ## começa o codigo (correção do shelbão kkkk)
 
         return w_peso, b
 
-                                                        #modelo 3d exeplo (feito pelo claude)
-    def soup_bowl(x, y, w_peso, b):                          # [3D] função nova, igual à sua
-        """Gráfico 3D do custo J(w, b) em formato de 'tigela'."""
-        amp_w = max(abs(w_peso), 1) * 2                      # [3D] faixa centrada no w aprendido
-        amp_b = max(abs(b), 1) * 2                           # [3D] faixa centrada no b aprendido
-        w_vals = np.linspace(w_peso - amp_w, w_peso + amp_w, 60)
-        b_vals = np.linspace(b - amp_b, b + amp_b, 60)
-        W, B = np.meshgrid(w_vals, b_vals)
-        J = np.zeros_like(W)
-        for i in range(W.shape[0]):
-            for j in range(W.shape[1]):
-                J[i, j] = custo(x, W[i, j], B[i, j], y)      # [3D] usa a sua função custo() (claude)
-
-        fig = plt.figure(figsize=(8, 6))
-        ax = fig.add_subplot(111, projection="3d")
-        ax.plot_surface(W, B, J, cmap="viridis", alpha=0.85)
-        ax.set_xlabel("w")
-        ax.set_ylabel("b")
-        ax.set_zlabel("Custo J(w, b)")
-        ax.set_title("Soup bowl: função de custo feita pela IA de shelby")
-
-
 
 # [ADICIONADO] função nova com os 4 gráficos na mesma tela (gemini, e revisado por el-shelbyto)
     def mostrar_graficos(x_train, y_train, w_peso, b, historico, hist_w, hist_b):
